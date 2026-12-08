@@ -4,6 +4,10 @@ A methodological critique concerning evidentiary standards for inevitability cla
 
 Based on official documentation, epistemic humility, intellectual honesty and scientific curiosity.
 
+## CORRIGENDA [ 2026-12-08 ]
+
+Critical bug: §II-4.3.1 ("The Coefficient of Restitution Paradox") will be fixed with the next update.
+
 ## Changelog 🦄🥚 
 
 ### v1.1 [ 2026-09-13 ]
